@@ -13,7 +13,7 @@ Your kitchen list, shopping list, calorie log, language and settings are stored 
 - **Meal ideas**: the list of food in your kitchen is sent the same way.
 - **Barcode scans**: the barcode number is sent to Open Food Facts to get the product details.
 
-The FridgeMate server does not store your photos or text. Google processes them under its Gemini API terms for paid services.
+The FridgeMate server does not store your photos or text. Google processes them under its Gemini API terms for paid services: they are not used to train its models, but Google may keep them for a limited time (up to 55 days) to detect abuse and meet legal duties.
 
 ## What the server keeps
 - A random app ID with the date it was created, how many AI scans it has used, and whether it has Premium.
@@ -61,4 +61,4 @@ Email 4adventure0@gmail.com and ask for your FridgeMate data to be deleted. If y
 
 - A purchase made through Google Play stays in your Google account. FridgeMate cannot delete Google's record of that payment.
 - Uninstalling does not cancel a subscription. Cancel it in Google Play.
-- Photos, pasted orders and kitchen lists sent for an AI scan are not stored by the FridgeMate server.
+- Photos, pasted orders and kitchen lists sent for an AI scan are not stored by the FridgeMate server. Google may keep them for up to 55 days to detect abuse, after which they are deleted.

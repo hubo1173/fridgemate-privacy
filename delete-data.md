@@ -23,6 +23,6 @@ Email 4adventure0@gmail.com and ask for your FridgeMate data to be deleted. If y
 
 - A purchase made through Google Play stays in your Google account. FridgeMate cannot delete Google's record of that payment.
 - Uninstalling does not cancel a subscription. Cancel it in Google Play.
-- Photos, pasted orders and kitchen lists sent for an AI scan are not stored by the FridgeMate server.
+- Photos, pasted orders and kitchen lists sent for an AI scan are not stored by the FridgeMate server. Google may keep them for up to 55 days to detect abuse, after which they are deleted.
 
 See also the [privacy policy](README.md).

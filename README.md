@@ -1,6 +1,6 @@
 # FridgeMate privacy policy
 
-Last updated: 26 December 2026
+Last updated: 31 December 2026
 
 FridgeMate shows what food you have, what to cook and what to buy. It is made by 4 Adventure. Contact: 4adventure0@gmail.com
 
@@ -20,13 +20,13 @@ The FridgeMate server does not store your photos or text. Google processes them 
 - A one-way hash of your IP address with the date, to limit abuse of free scans.
 
 ## Purchases
-Subscriptions are bought through Google Play. RevenueCat checks your subscription status using your random app ID and Google's purchase information. FridgeMate never receives your card details.
+Subscriptions are bought through Google Play or the Amazon Appstore, depending on where you got the app. RevenueCat checks your subscription status using your random app ID and Google's or Amazon's purchase information. FridgeMate never receives your card details.
 
 ## Selling and advertising
 Your data is not sold and not used for advertising.
 
 ## Deleting your data
-Uninstalling FridgeMate removes the data on your phone. To delete what the server or RevenueCat holds, email 4adventure0@gmail.com. If you have bought something, include your Google Play order number so the right record can be found. Uninstalling does not cancel a subscription; cancel it in Google Play.
+Uninstalling FridgeMate removes the data on your phone. To delete what the server or RevenueCat holds, email 4adventure0@gmail.com. If you have bought something, include your Google Play or Amazon order number so the right record can be found. Uninstalling does not cancel a subscription; cancel it in Google Play or in your Amazon account.
 
 ## Children
 FridgeMate is not directed at children.
@@ -38,7 +38,7 @@ Versions 1.0.x sent scan photos to xAI instead of the FridgeMate server and Goog
 
 # FridgeMate: delete your data
 
-This page is for the FridgeMate app on Google Play, made by 4 Adventure.
+This page is for the FridgeMate app on Google Play and the Amazon Appstore, made by 4 Adventure.
 
 FridgeMate has no sign-up. Your kitchen is stored on your phone.
 
@@ -52,13 +52,13 @@ To delete everything the app stores on your phone, including the calorie log, la
 
 ## Delete the data on the server
 
-Email 4adventure0@gmail.com and ask for your FridgeMate data to be deleted. If you have bought something, include your Google Play order number so the right record can be found. This covers:
+Email 4adventure0@gmail.com and ask for your FridgeMate data to be deleted. If you have bought something, include your Google Play or Amazon order number so the right record can be found. This covers:
 
 - the random app ID, the date it was created, its AI scan count and whether it has Premium
 - the subscription status held by RevenueCat
 
 ## Data that is kept
 
-- A purchase made through Google Play stays in your Google account. FridgeMate cannot delete Google's record of that payment.
-- Uninstalling does not cancel a subscription. Cancel it in Google Play.
+- A purchase stays in your Google or Amazon account. FridgeMate cannot delete Google's or Amazon's record of that payment.
+- Uninstalling does not cancel a subscription. Cancel it in Google Play or in your Amazon account.
 - Photos, pasted orders and kitchen lists sent for an AI scan are not stored by the FridgeMate server. Google may keep them for up to 55 days to detect abuse, after which they are deleted.
